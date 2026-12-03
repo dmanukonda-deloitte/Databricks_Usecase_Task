@@ -1,0 +1,12 @@
+customer_id,full_name,email,phone,national_id,region,city,tier,change_date
+1,Asha Rao,asha.rao@mail.com,+91-98450-11001,IN882341,APAC,Pune,Gold,2026-01-01
+2,Ben Mueller,ben.mueller@mail.de,+49-170-2200311,DE774201,EMEA,Berlin,Silver,2026-01-01
+3,Carla Diaz,carla.diaz@mail.com,+1-415-555-0142,US551290,AMER,Denver,Bronze,2026-01-01
+4,Dana Levi,dana.levi@mail.il,+972-50-555-0199,IL930482,EMEA,Haifa,Silver,2026-01-01
+5,Eli Chen,eli.chen@mail.com,+86-138-0013-8000,CN330918,APAC,Shanghai,Silver,2026-01-01
+6,Fatima Noor,fatima.noor@mail.ae,+971-50-123-4567,AE117733,EMEA,Dubai,Bronze,2026-01-01
+7,Bad Email,not-an-email,+1-555-0000,US000001,AMER,Boston,Gold,2026-01-01
+,Missing Id,missing.id@mail.com,+1-555-0001,US000002,AMER,Boston,Gold,2026-01-01
+8,Gus Park,gus.park@mail.kr,+82-10-1234-5678,KR408815,APAC,Seoul,Platinum,2026-01-01
+1,Asha Rao,asha.rao@mail.com,+91-98450-11001,IN882341,APAC,Pune,Gold,2026-01-01
+9,Hana Kim,hana.kim@mail.kr,+82-10-1234-5679,KR408816,APAC,Seoul,Gold,2026-02-30

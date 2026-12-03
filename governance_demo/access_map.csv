@@ -1,0 +1,6 @@
+user_email,role,region
+emea.support@yourcompany.com,support,EMEA
+apac.support@yourcompany.com,support,APAC
+amer.support@yourcompany.com,support,AMER
+auditor@yourcompany.com,auditor,ALL
+you@yourcompany.com,auditor,ALL
